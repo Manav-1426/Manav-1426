@@ -26,7 +26,7 @@
 
 ```ts
 const manav = {
-  name: "Kansagra Manav",
+  name: "Kansagara Manav",
   handle: "Manav-1426",
   education: "B.Tech CSE @ CHARUSAT University",
   location: "India",

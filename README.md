@@ -87,7 +87,7 @@ Web-based retail inventory, product tracking, and billing management system.
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Manav--1426-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7)](https://github.com/Manav-1426)
-[![Email](https://img.shields.io/badge/Email-24dcs038%40charusat.edu.in-1a1b26?style=for-the-badge&logo=gmail&logoColor=9ece6a)](mailto:24dcs038@charusat.edu.in)
+[![Email](https://img.shields.io/badge/Email-manavkansagara1@gmail.com-1a1b26?style=for-the-badge&logo=gmail&logoColor=9ece6a)](mailto:24dcs038@charusat.edu.in)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b26&height=100&section=footer" width="100%" alt="Footer Wave" />
 

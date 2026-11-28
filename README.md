@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1100&color=7AA2F7&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Kansagra+Manav+%F0%9F%91%8B;Full-Stack+%26+AI+Tools+Developer;B.Tech+CSE+%40+CHARUSAT+University" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1100&color=7AA2F7&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Kansagara+Manav+%F0%9F%91%8B;Full-Stack+%26+AI+Tools+Developer;B.Tech+CSE+%40+CHARUSAT+University" alt="Typing SVG" />
 
 <p align="center">
   <a href="https://github.com/Manav-1426">
@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/github/followers/Manav-1426?label=Followers&style=flat-square&color=bb9af7&logo=github&logoColor=white" alt="Followers" />
   </a>
   <a href="mailto:24dcs038@charusat.edu.in">
-    <img src="https://img.shields.io/badge/Email-24dcs038%40charusat.edu.in-9ece6a?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-manavkansagara1@gmail.com-9ece6a?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 

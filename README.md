@@ -1,55 +1,30 @@
-<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/hero-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.gif">
+  <img src="assets/hero-light.gif" width="100%" alt="A minimal terminal-inspired banner for Kansagra Manav, with a slow sage-green scanline.">
+</picture>
 
-<img src="./assets/pixel-studio.svg" width="100%" alt="Kansagra Manav Pixel Studio" />
+# Kansagra Manav
 
-<br /><br />
+I build practical software around code intelligence, applied machine learning, and useful everyday workflows. I’m currently working on [CodeOracle](https://github.com/Manav-1426/codeoracle), which helps developers understand unfamiliar codebases and plan modernization.
 
-<a href="https://www.gitskins.com">
-  <img src="https://www.gitskins.com/api/card-animated?username=Manav-1426&theme=cyberpunk" alt="Manav-1426 GitSkins Cyberpunk Card" width="100%" />
-</a>
+## Selected work
 
-</div>
+- [CodeOracle](https://github.com/Manav-1426/codeoracle) — Explore an unfamiliar Python or JavaScript codebase and turn that discovery into a reviewable modernization plan. `TypeScript` · `Python`
+- [Phishing Detection System](https://github.com/Manav-1426/phishing-detection-system) — Combines machine learning, semantic analysis, and a browser extension for phishing protection. `Python`
+- [HealthLens AI](https://github.com/Manav-1426/heart_disease_predictor) — An explainable cardiometabolic risk-assessment research prototype, not a diagnostic tool. `JavaScript` · `TypeScript` · `Python`
+- [General Store Management](https://github.com/Manav-1426/generalstoremanagement) — A web app for retail inventory and billing. `HTML` · `PHP` · `JavaScript`
 
----
+## What I like building
 
-## 🌌 Repo Galaxy
+Code tools that make unfamiliar systems easier to understand, applied ML with clear boundaries, and focused software for real workflows.
 
-<div align="center">
+## Languages in my projects
 
-<img src="./assets/repo-galaxy.svg" width="100%" alt="Manav-1426 Repo Galaxy" />
+`TypeScript` · `Python` · `JavaScript` · `HTML` · `PHP`
 
-<br /><br />
+## Connect
 
-| Planet | Repository | Stack | Link |
-| :--- | :--- | :--- | :--- |
-| 🧠 | **CodeOracle** — AI legacy codebase explainer, mapper & test generator | `TypeScript` | [Explore →](https://github.com/Manav-1426/codeoracle) |
-| 🛡️ | **Phishing Detection System** — ML system for phishing threat classification | `Python` ★ 1 | [Explore →](https://github.com/Manav-1426/phishing-detection-system) |
-| ❤️ | **Heart Disease Predictor** — Clinical data analysis & predictive modeling | `JavaScript` | [Explore →](https://github.com/Manav-1426/heart_disease_predictor) |
-| 🏪 | **General Store Management** — Retail inventory & billing web system | `HTML / JS` | [Explore →](https://github.com/Manav-1426/generalstoremanagement) |
-
-</div>
-
----
-
-## 🛠️ Tech Stack & Streak
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,py,html,css,react,nextjs,tailwind,nodejs,postgres,mongodb,firebase,supabase,git&perline=7" alt="Tech Stack" />
-
-<br /><br />
-
-<img src="https://streak-stats.demolab.com?user=Manav-1426&theme=synthwave&hide_border=true&border_radius=12" alt="GitHub Streak Stats" />
-
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Kansagara Manav
-
-[![GitHub](https://img.shields.io/badge/GitHub-Manav--1426-090d1f?style=for-the-badge&logo=github&logoColor=00f5d4)](https://github.com/Manav-1426)
-[![Email](https://img.shields.io/badge/Email-manavkansagara1%40gmail.com-090d1f?style=for-the-badge&logo=gmail&logoColor=ff2a85)](mailto:manavkansagara1@gmail.com)
-
-</div>
+[GitHub](https://github.com/Manav-1426) · [Email](mailto:manavkansagara1@gmail.com)

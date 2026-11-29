@@ -1,42 +1,52 @@
-## Selected work
-
 <div align="center">
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/orbit-still.png">
-  <img src="assets/orbit.gif" width="100%" alt="Manav Kansagara: build, learn, repeat. An illustrated solar system represents ideas in motion.">
+  <img src="assets/orbit.gif" width="100%" alt="Manav Kansagara: build, learn, repeat. An animated solar system of ideas.">
 </picture>
 
-<p><b>Manav Kansagara · Building useful things and learning in public</b></p>
+### Hey, I'm Manav Kansagara 👋
+
+**I turn curiosity into code, experiments, and useful software.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Manav--1426-101c29?style=for-the-badge&logo=github)](https://github.com/Manav-1426)
+[![Email](https://img.shields.io/badge/Say_hello-Email-f4c574?style=for-the-badge&logo=gmail&logoColor=101c29)](mailto:manavkansagara1@gmail.com)
 
 </div>
 
-## The idea behind the work
+## 🪐 Inside my creative universe
 
-> I like making complicated things easier to understand, from unfamiliar codebases to real-world data.
+Code intelligence, applied machine learning, and practical apps are the worlds I keep coming back to. I like exploring how things work—and making them easier for people to use.
 
-- 🔭 Exploring **code intelligence, applied machine learning, and practical software**
-- 🛠️ Working with **Python, TypeScript, JavaScript, HTML, and PHP**
+<img src="assets/pixel-studio.svg" width="100%" alt="A pixel-art developer studio illustration">
 
-*Small, useful work over vague claims.*
-
-## Case studies
+## 🚀 Mission log: selected projects
 
 <table>
-<tr><td width="32%"><b><a href="https://github.com/Manav-1426/codeoracle">CodeOracle</a></b></td><td>Explore unfamiliar codebases and turn discovery into a reviewable modernization plan.<br/><sub>TypeScript · Python · Code intelligence</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Manav-1426/phishing-detection-system">Phishing Detection System</a></b></td><td>Phishing protection combining machine learning, semantic analysis, and a browser extension.<br/><sub>Python · Security + ML</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Manav-1426/heart_disease_predictor">HealthLens AI</a></b></td><td>An explainable cardiometabolic risk-assessment research prototype, not a diagnostic tool.<br/><sub>JavaScript · TypeScript · Python</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Manav-1426/generalstoremanagement">General Store Management</a></b></td><td>A web app for retail inventory and billing.<br/><sub>HTML · PHP · JavaScript</sub></td></tr>
+<tr><td width="50%"><h3>🔎 <a href="https://github.com/Manav-1426/codeoracle">CodeOracle</a></h3><p>Explore unfamiliar codebases and create a reviewable modernization plan.</p><sub>TypeScript · Python · Code intelligence</sub></td><td width="50%"><h3>🛡️ <a href="https://github.com/Manav-1426/phishing-detection-system">Phishing Detection</a></h3><p>Machine learning, semantic analysis, and a browser extension for phishing protection.</p><sub>Python · Security + ML</sub></td></tr>
+<tr><td><h3>💓 <a href="https://github.com/Manav-1426/heart_disease_predictor">HealthLens AI</a></h3><p>An explainable cardiometabolic risk research prototype, not a diagnostic tool.</p><sub>JavaScript · TypeScript · Python</sub></td><td><h3>📦 <a href="https://github.com/Manav-1426/generalstoremanagement">Store Management</a></h3><p>Inventory and billing tools for an everyday retail workflow.</p><sub>HTML · PHP · JavaScript</sub></td></tr>
 </table>
 
-## Creative toolkit
+## ⚡ Tools in my orbit
 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-## Make something memorable
+## 📡 Activity in motion
 
-Have an interesting idea or project? Let’s connect.
+A snapshot of my GitHub activity, refreshed as I build.
 
-[GitHub](https://github.com/Manav-1426) · [Email](mailto:manavkansagara1@gmail.com)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Manav-1426&amp;theme=github_dark" width="100%" alt="GitHub activity summary for Manav-1426">
 
-<p align="center"><sub>Manav Kansagara · Adapted from the <a href="https://www.gitskins.com/templates/creative-portfolio">GitSkins Creative Portfolio template</a></sub></p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Manav-1426&amp;theme=github_dark">
+  <img src="assets/contribution-snake.gif" width="100%" alt="Animated snake travelling through Manav's GitHub contribution graph, updated daily">
+</picture>
+
+<div align="center">
+
+**Build · Learn · Repeat** ✨
+
+<sub>Manav Kansagara · Adapted from the <a href="https://www.gitskins.com/templates/creative-portfolio">GitSkins Creative Portfolio template</a></sub>
+
+</div>
+

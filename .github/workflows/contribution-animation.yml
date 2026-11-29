@@ -1,0 +1,32 @@
+name: Update contribution animation
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: profile-contribution-animation
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: Manav-1426
+          outputs: |
+            assets/contribution-snake.gif?color_snake=orange&color_dots=%23223545,%233d766d,%235ba892,%2391d3aa,%23f4c574&color_background=%23101c29
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save refreshed animation
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/contribution-snake.gif
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update contribution animation'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

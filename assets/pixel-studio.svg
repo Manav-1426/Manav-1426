@@ -65,7 +65,7 @@
   <rect x="74" y="140" width="210" height="6" fill="#2a2d4a"/>
 
   <rect x="360" y="44" width="480" height="64" rx="10" fill="#0d0e1a" stroke="#7aa2f7" stroke-width="2" filter="url(#glow)"/>
-  <text x="600" y="80" text-anchor="middle" fill="#00f5d4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="800" letter-spacing="3" filter="url(#glow)">KANSAGRA MANAV</text>
+  <text x="600" y="80" text-anchor="middle" fill="#00f5d4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="800" letter-spacing="3" filter="url(#glow)">MANAV KANSAGARA</text>
   <text x="600" y="99" text-anchor="middle" fill="#bb9af7" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2">PIXEL STUDIO // CREATIVE DEV</text>
 
   <rect x="910" y="72" width="226" height="14" fill="#3b2f4a"/>
@@ -112,7 +112,7 @@
   <rect x="718" y="292" width="20" height="16" fill="#3b4261"/>
   <rect x="698" y="304" width="60" height="6" fill="#565f89"/>
   <text x="626" y="182" fill="#9ece6a" font-family="ui-monospace, monospace" font-size="12" font-weight="700">$ whoami</text>
-  <text x="626" y="202" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12">&gt; Kansagara Manav</text>
+  <text x="626" y="202" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12">&gt; Manav Kansagara</text>
   <text x="626" y="226" fill="#7aa2f7" font-family="ui-monospace, monospace" font-size="12" font-weight="700">$ status --live</text>
   <text x="626" y="246" fill="#00f5d4" font-family="ui-monospace, monospace" font-size="12">&gt; Shipping CodeOracle</text>
   <rect x="626" y="262" width="8" height="12" fill="#00f5d4" class="blink"/>

@@ -20,11 +20,17 @@ jobs:
             assets/contribution-snake.gif?color_snake=orange&color_dots=%23223545,%233d766d,%235ba892,%2391d3aa,%23f4c574&color_background=%23101c29
         env:
           GITHUB_TOKEN: ${{ github.token }}
+      - name: Install image renderer
+        run: python3 -m pip install pillow==11.3.0
+      - name: Render contribution city
+        run: python3 scripts/render_contribution_city.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Save refreshed animation
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/contribution-snake.gif
+          git add assets/contribution-snake.gif assets/contribution-city.gif assets/contribution-city.png
           if ! git diff --cached --quiet; then
             git commit -m 'Update contribution animation'
             git pull --rebase origin main

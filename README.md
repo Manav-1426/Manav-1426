@@ -1,30 +1,42 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/hero-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.gif">
-  <img src="assets/hero-light.gif" width="100%" alt="A minimal terminal-inspired banner for Kansagra Manav, with a slow sage-green scanline.">
-</picture>
-
-# Kansagra Manav
-
-I build practical software around code intelligence, applied machine learning, and useful everyday workflows. I’m currently working on [CodeOracle](https://github.com/Manav-1426/codeoracle), which helps developers understand unfamiliar codebases and plan modernization.
-
 ## Selected work
 
-- [CodeOracle](https://github.com/Manav-1426/codeoracle) — Explore an unfamiliar Python or JavaScript codebase and turn that discovery into a reviewable modernization plan. `TypeScript` · `Python`
-- [Phishing Detection System](https://github.com/Manav-1426/phishing-detection-system) — Combines machine learning, semantic analysis, and a browser extension for phishing protection. `Python`
-- [HealthLens AI](https://github.com/Manav-1426/heart_disease_predictor) — An explainable cardiometabolic risk-assessment research prototype, not a diagnostic tool. `JavaScript` · `TypeScript` · `Python`
-- [General Store Management](https://github.com/Manav-1426/generalstoremanagement) — A web app for retail inventory and billing. `HTML` · `PHP` · `JavaScript`
+<div align="center">
 
-## What I like building
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/orbit-still.png">
+  <img src="assets/orbit.gif" width="100%" alt="Manav Kansagara: build, learn, repeat. An illustrated solar system represents ideas in motion.">
+</picture>
 
-Code tools that make unfamiliar systems easier to understand, applied ML with clear boundaries, and focused software for real workflows.
+<p><b>Manav Kansagara · Building useful things and learning in public</b></p>
 
-## Languages in my projects
+</div>
 
-`TypeScript` · `Python` · `JavaScript` · `HTML` · `PHP`
+## The idea behind the work
 
-## Connect
+> I like making complicated things easier to understand, from unfamiliar codebases to real-world data.
+
+- 🔭 Exploring **code intelligence, applied machine learning, and practical software**
+- 🛠️ Working with **Python, TypeScript, JavaScript, HTML, and PHP**
+
+*Small, useful work over vague claims.*
+
+## Case studies
+
+<table>
+<tr><td width="32%"><b><a href="https://github.com/Manav-1426/codeoracle">CodeOracle</a></b></td><td>Explore unfamiliar codebases and turn discovery into a reviewable modernization plan.<br/><sub>TypeScript · Python · Code intelligence</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/Manav-1426/phishing-detection-system">Phishing Detection System</a></b></td><td>Phishing protection combining machine learning, semantic analysis, and a browser extension.<br/><sub>Python · Security + ML</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/Manav-1426/heart_disease_predictor">HealthLens AI</a></b></td><td>An explainable cardiometabolic risk-assessment research prototype, not a diagnostic tool.<br/><sub>JavaScript · TypeScript · Python</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/Manav-1426/generalstoremanagement">General Store Management</a></b></td><td>A web app for retail inventory and billing.<br/><sub>HTML · PHP · JavaScript</sub></td></tr>
+</table>
+
+## Creative toolkit
+
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+
+## Make something memorable
+
+Have an interesting idea or project? Let’s connect.
 
 [GitHub](https://github.com/Manav-1426) · [Email](mailto:manavkansagara1@gmail.com)
+
+<p align="center"><sub>Manav Kansagara · Adapted from the <a href="https://www.gitskins.com/templates/creative-portfolio">GitSkins Creative Portfolio template</a></sub></p>
